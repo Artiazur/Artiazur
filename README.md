@@ -11,24 +11,13 @@
 ![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=python&logoColor=white)
 ![Alembic](https://img.shields.io/badge/Alembic-282C34?style=for-the-badge&logo=python&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 ![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Bash Script](https://img.shields.io/badge/Bash%20Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ## 🏗️ Architecture & Practices
 Clean Architecture · Currently learning Microservices
 
-## 🚀 Featured Project
-
-### [LearnOps-app](https://github.com/Artiazur/LearnOps-app) `🚧 In Progress`
-A backend-focused portfolio project built with a FastAPI + PostgreSQL backend and a Next.js frontend, designed around Clean Architecture principles (routes → services → repositories).
-
-- 🔐 JWT-based authentication with RS256 asymmetric signing
-- 🍪 httpOnly cookies + Redis for refresh token storage and revocation
-- 🏛️ Layered, microservice-ready architecture with clear separation of concerns
-- ⚙️ Async SQLAlchemy + Alembic for migrations
-
-`FastAPI` `PostgreSQL` `Redis` `SQLAlchemy` `Next.js`
